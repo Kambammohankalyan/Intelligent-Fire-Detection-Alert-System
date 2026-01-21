@@ -1,0 +1,19 @@
+# Virtual Environment
+myenv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Local settings and secrets
+.env
+*.log
+
+# Large files (optional, but good practice if not needed)
+*.mp4
+*.zip
+*.avi
+
+# Keep the model and sound if they are needed for the project to run
+!best.pt
+!firealarm.mp3
